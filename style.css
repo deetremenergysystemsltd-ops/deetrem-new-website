@@ -1,0 +1,237 @@
+/* ==========================
+   General Reset & Body
+========================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: 'Arial', sans-serif;
+}
+
+body {
+  background: #0d0d0d;
+  color: #f0f0f0;
+  line-height: 1.6;
+}
+
+/* ==========================
+   Navbar
+========================== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: rgba(10, 10, 10, 0.9);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar .logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #00f0ff;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #f0f0f0;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+  color: #ff2e2e;
+}
+
+/* ==========================
+   Hero Section
+========================== */
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+  text-align: center;
+  background: linear-gradient(135deg, #0066ff, #ff2e2e);
+  position: relative;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  animation: fadeIn 2s ease forwards;
+}
+
+.hero-content p {
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+  animation: fadeIn 2s 0.5s ease forwards;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #00f0ff;
+  color: #0d0d0d;
+  font-weight: bold;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #ff2e2e;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+/* ==========================
+   Sections
+========================== */
+section {
+  padding: 80px 20px;
+}
+
+section h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  color: #00f0ff;
+}
+
+/* ==========================
+   About Section
+========================== */
+.about p {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+  font-size: 1.2rem;
+}
+
+/* ==========================
+   Products Section
+========================== */
+.products .product-card {
+  max-width: 600px;
+  margin: 0 auto;
+  background: rgba(15, 15, 15, 0.85);
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.products .product-card:hover {
+  transform: scale(1.05);
+}
+
+/* ==========================
+   Gallery Section
+========================== */
+.slideshow {
+  max-width: 900px;
+  margin: 0 auto 50px auto;
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+}
+
+.slide {
+  display: none;
+  text-align: center;
+}
+
+.slide img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+.caption {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #fff;
+  font-weight: bold;
+  background: rgba(0,0,0,0.6);
+  padding: 8px 15px;
+  border-radius: 10px;
+}
+
+.video {
+  text-align: center;
+  margin-top: 30px;
+}
+
+/* ==========================
+   Contact Section
+========================== */
+.contact form {
+  max-width: 600px;
+  margin: 0 auto 30px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact input, .contact textarea {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  font-size: 1rem;
+}
+
+.contact button {
+  cursor: pointer;
+}
+
+/* ==========================
+   Footer
+========================== */
+footer {
+  background: #111;
+  text-align: center;
+  padding: 20px;
+  color: #888;
+}
+
+/* ==========================
+   Animations
+========================== */
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(20px);}
+  100% { opacity: 1; transform: translateY(0);}
+}
+
+.fade-up {
+  opacity: 0;
+  animation: fadeIn 1s forwards;
+}
+
+/* ==========================
+   Responsive
+========================== */
+@media screen and (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+  section h2 {
+    font-size: 2rem;
+  }
+  .nav-links {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
